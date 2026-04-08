@@ -3,3 +3,5 @@ b = 'for second commit'
 
 print(a)
 print(b)
+
+strmaster = 'complicated merge 2 master'
