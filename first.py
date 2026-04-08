@@ -1,2 +1,4 @@
 a = 'welcome to ml playlist'
 b = 'for second commit'
+
+print(a)
